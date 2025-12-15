@@ -1,0 +1,7 @@
+{
+  "name": "CACHIN$ -  Gastos HOGAR",
+  "description": "Control de gastos hogareños simple y directo. Carga manual o por voz con IA.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
